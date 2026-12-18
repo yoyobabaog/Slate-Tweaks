@@ -1,3 +1,5 @@
+<img width="256" height="256" alt="694944276-18055279-9bb2-4323-a2ca-5dd27eb4e2c1" src="https://github.com/user-attachments/assets/9aa3a2a4-7332-448d-a840-7fb89b1d8090" />
+
 <div align="center">
 
 # Slate
