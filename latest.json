@@ -1,0 +1,14 @@
+{
+  "version": "3.1.1",
+  "mandatory": false,
+  "notes": [
+    "Autopilot & 0.5ms Timer Resolution — auto-boosts games on launch and restores on exit",
+    "Slate Ultra Power Plan & Slate Pro Tweaks — custom zero-throttle Windows power plan",
+    "Crosshair Overlay — safe click-through DWM crosshair studio",
+    "Game HUD — live CPU, RAM, playtime & clock corner overlay",
+    "Display & Audio — 1-click Hz switcher, Keep Awake, Master Volume & Do Not Disturb",
+    "In-Game Tools — Live Ping/Jitter guard, RAM Trim, Timers & eDPI calculator",
+    "5 Live Themes, redesigned top bar, smoother animations & auto-updater"
+  ],
+  "url": "https://github.com/yoyobabaog/Slate-Tweaks/releases/latest/download/Slate-Setup-3.1.1.exe"
+}
